@@ -32,7 +32,7 @@ a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offs
 .btn{white-space:nowrap}.btn:active{transform:translateY(1px)}
 .btn.line,header .btn{background-color:#0000;color:var(--fg);border-color:currentColor}
 @media(hover:hover){.btn:hover{background-size:100% 100%;color:var(--on);border-color:var(--fg)}}
-#world{position:fixed;inset:0;z-index:0;width:100%;height:100%;display:block;opacity:0;transition:opacity 1.1s}
+#world{position:fixed;inset:0;z-index:0;width:100%;height:100%;display:block;opacity:0;transition:opacity .9s}
 .on #world{opacity:1}.flat #world{display:none}
 #shade{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:var(--shade);background:linear-gradient(calc(90deg*var(--side)*-1),#0a0504d9,#0a050499 34%,#0a050400 62%)}
 .nb{white-space:nowrap}.flat #load{background-image:url(img/desk.webp)}
@@ -44,10 +44,10 @@ main,footer{position:relative;z-index:2}
 <body>
 
 <style>
-#load{position:fixed;inset:0;z-index:-1;background:#0c0706 url(img/still.webp) 50% 50%/cover}
-#prog{position:fixed;z-index:9;left:50%;bottom:clamp(28px,7svh,70px);width:240px;margin-left:-120px;text-align:center;color:var(--paper);font-weight:500;font-size:22px;transition:opacity .4s;text-shadow:0 1px 14px #000a}
-#prog i{display:block;height:1px;margin-top:14px;background:#fff5;overflow:hidden}
-#prog b{display:block;height:100%;background:#fff;transform:scaleX(0);transform-origin:0 0;transition:transform .2s}
+#load{position:fixed;inset:0;z-index:-1;background:radial-gradient(110% 120% at 12% 0,#f1e6d0,#bdb7ab) 50% 50%/cover}
+#prog{position:fixed;z-index:9;left:50%;top:46%;width:240px;margin-left:-120px;text-align:center;color:var(--ink);font-weight:500;font-size:22px;transition:opacity .4s;}
+#prog i{display:block;height:1px;margin-top:14px;background:#17100f38;overflow:hidden}
+#prog b{display:block;height:100%;background:var(--ink);transform:scaleX(0);transform-origin:0 0;transition:transform .2s}
 .on #prog{opacity:0;pointer-events:none}
 </style>
 <div id="load" aria-hidden="true"></div>
