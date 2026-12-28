@@ -48,6 +48,6 @@ It is a plain static site, so any host works. On Vercel, import this repo, choos
 
 ## Credits
 
-[Three.js](https://threejs.org), [postprocessing](https://github.com/pmndrs/postprocessing), [GSAP](https://gsap.com) and [Lenis](https://github.com/darkroomengineering/lenis) load from jsDelivr. Fonts: [Bodoni Moda](https://fonts.google.com/specimen/Bodoni+Moda) for Janeesh and the headlines, [Archivo](https://fonts.google.com/specimen/Archivo) for the robot and the computer, and [Instrument Sans](https://fonts.google.com/specimen/Instrument+Sans) for reading. Surface materials: [ambientCG](https://ambientcg.com) (CC0).
+[Three.js](https://threejs.org), [postprocessing](https://github.com/pmndrs/postprocessing), [GSAP](https://gsap.com) and [Lenis](https://github.com/darkroomengineering/lenis) load from jsDelivr. Font: [Satoshi](https://www.fontshare.com/fonts/satoshi) by Indian Type Foundry, loaded from Fontshare. Surface materials: [ambientCG](https://ambientcg.com) (CC0).
 
 The Nexlevr name, logo and robot, and the photos of Janeesh Pemmasani, belong to their owner.
